@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @astronoon
 - 👀 I’m interested in learning new things
-- 🌱 I’m currently learning python
+- 🌱 I’m currently learning python and C++
 - 😄 Pronouns: she/her
 
 <!---
