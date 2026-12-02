@@ -46,6 +46,11 @@ I'm a student of Applied Mathematics and Scientific Computing at ICMC, Universit
   <img src="https://img.shields.io/badge/ENGLISH-FLUENT-CBA6F7?style=for-the-badge&labelColor=1E1E2E&color=CBA6F7">
 </p>
 
+## 🌱 Currently
+
+- 🎯 Working on: Personal Projects
+- 📚 Learning: More libraries for C++
+
 ## 💻 Projects
 
 <table>
