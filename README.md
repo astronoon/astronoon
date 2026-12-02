@@ -39,6 +39,13 @@ I'm a student of Applied Mathematics and Scientific Computing at ICMC, Universit
 </tr>
 </table>
 
+## 🌎 Languages
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PORTUGU%C3%8AS-NATIVE-CBA6F7?style=for-the-badge&labelColor=1E1E2E&color=CBA6F7">
+  <img src="https://img.shields.io/badge/ENGLISH-FLUENT-CBA6F7?style=for-the-badge&labelColor=1E1E2E&color=CBA6F7">
+</p>
+
 ## 💻 Projects
 
 <table>
