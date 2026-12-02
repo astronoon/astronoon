@@ -19,7 +19,7 @@
 
 **Hi, I am Bruna!! Also known as astronoon!!**
 
-I'm a student of Applied Mathematics and Scientific Computing at USP. Every day I try to improve my programming skills!!
+I'm a student of Applied Mathematics and Scientific Computing at ICMC, University of São Paulo. Every day I try to improve my programming skills!!
 
 ⚒️ **Tech Stack**
 
