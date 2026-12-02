@@ -26,6 +26,14 @@ I'm a student of Applied Mathematics and Scientific Computing at ICMC, Universit
 ![Python](https://img.shields.io/badge/PYTHON-CBA6F7?style=for-the-badge&logo=python&logoColor=black)
 ![C](https://img.shields.io/badge/C-CBA6F7?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-CBA6F7?style=for-the-badge&logo=cplusplus&logoColor=black)
+![LaTeX](https://img.shields.io/badge/LATEX-CBA6F7?style=for-the-badge&logo=latex&logoColor=black)
+![Jupyter](https://img.shields.io/badge/JUPYTER-CBA6F7?style=for-the-badge&logo=jupyter&logoColor=black)
+
+🛠️ **Tools**
+
+![VS Code](https://img.shields.io/badge/VS%20CODE-CBA6F7?style=for-the-badge&logo=visualstudiocode&logoColor=black)
+![Google Colab](https://img.shields.io/badge/GOOGLE%20COLAB-CBA6F7?style=for-the-badge&logo=googlecolab&logoColor=black)
+![Notion](https://img.shields.io/badge/NOTION-CBA6F7?style=for-the-badge&logo=notion&logoColor=black)
 
 </td>
 </tr>
