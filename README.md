@@ -49,8 +49,7 @@ I'm a student of Applied Mathematics and Scientific Computing at ICMC, Universit
 ## 🌱 Currently
 
 - 🎯 Working on: Personal Projects
-- 📚 Learning: Renpy
-
+- 📚 Learning: Ren'Py
 ## 💻 Projects
 
 <table>
