@@ -49,7 +49,7 @@ I'm a student of Applied Mathematics and Scientific Computing at ICMC, Universit
 ## 🌱 Currently
 
 - 🎯 Working on: Personal Projects
-- 📚 Learning: More libraries for C++
+- 📚 Learning: Renpy
 
 ## 💻 Projects
 
